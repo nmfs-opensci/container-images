@@ -21,6 +21,7 @@ dependencies:
   - imageio # helps writing image files
   - apng # create animation from multiple png
   - holoviews
+  - panel>=1.9.6,<1.10
   - graphviz
   - bqplot # 2-D visualization system
   - regionmask # create masks of (geo)spatial regions

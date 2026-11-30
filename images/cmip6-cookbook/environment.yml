@@ -27,6 +27,7 @@ dependencies:
   - esgf-pyclient
   - hvplot
   - holoviews
+  - panel>=1.9.6,<1.10
   - jupyter-book
   - jupyterlab
   - jupyter_server
