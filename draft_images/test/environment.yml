@@ -43,6 +43,7 @@ dependencies:
   - imageio # helps writing image files
   - apng # create animation from multiple png
   - holoviews
+  - panel>=1.9.6,<1.10
   - graphviz
   - regionmask # create masks of (geo)spatial regions
   - contextily # base maps
